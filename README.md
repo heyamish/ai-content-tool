@@ -1,33 +1,40 @@
-## Getting Started
+# What is AI Content Tool?
 
-First, run the development server:
+A web-based AI content generator built using **Next.js 14**, **React**, **TailwindCSS**, **TypeScript**, and **Clerk** for authentication. It allows users to log in securely and generate content using AI.
 
-```bash
-npm run dev
+---
 
-yarn dev
+## Features
 
-pnpm dev
+- Modern UI with TailwindCSS
+- Secure authentication via Clerk
+- Built with Next.js 14 and TypeScript
+- Designed for easy expansion and future features
 
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Project Structure
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+ai-content-tool/
+├── app/
+├── components/
+├── utils/
+├── public/
+├── styles/
+├── .env.local
+└── ...
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+## How to Setup?
 
-## Learn More
+**Clone the repository**
+   git clone https://github.com/heyamish-dev/ai-content-tool.git
+   cd ai-content-tool
 
-To learn more about Next.js, take a look at the following resources:
+   npm install
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+   NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=your_key_here
+   CLERK_SECRET_KEY=your_secret_key
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+   npm run dev
+   
+   **Visit http://localhost:3000**
